@@ -45,7 +45,7 @@ Select an immutable chart version. Unless the user requests a specific Console v
 PHASE_VERSION="$(
   curl --fail --silent --show-error --location \
     --header 'Accept: application/vnd.github+json' \
-    https://api.github.com/repos/phasehq/console/releases/latest |
+    https://api.github.com/repos/phasehq/phase/releases/latest |
   jq -er '
     select(.draft == false and .prerelease == false)
     | .tag_name
